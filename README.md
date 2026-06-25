@@ -1,4 +1,4 @@
-# MNIST Classification Feedforward Neural Network Built From Scratch
+#   MNIST Classification Feedforward Neural Network Built From Scratch
 
 A production-quality, fully modular Feedforward Neural Network (FNN) built **completely from scratch** using only Python and NumPy. No deep learning frameworks (PyTorch, TensorFlow, JAX), automatic differentiation engines (Autograd), or ML model libraries (scikit-learn models) are used. All mathematical formulas, layer propagations, analytical derivatives, optimizers, and evaluation metrics are coded directly using matrix calculus.
 
